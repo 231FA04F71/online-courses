@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - Online Course Hub</title>
+  <link rel="stylesheet" href="style.css" />
+  
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #f0f8ff, #e6f7ff);
+      color: #333;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 30px;
+      flex-wrap: wrap;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 4px;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover, nav a.active {
+      background-color: #1abc9c;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding: 60px 20px;
+      background: linear-gradient(to right, #ffe0e9, #e0f7fa);
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      background: #1abc9c;
+      color: white;
+      padding: 10px 22px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #16a085;
+    }
+
+    .about, .testimonials, .instructors {
+      padding: 60px 30px;
+      text-align: center;
+    }
+
+    .features, .testimonial-grid, .instructor-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .feature, .testimonial, .instructor {
+      background: #fff;
+      padding: 20px;
+      width: 250px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .feature:hover, .testimonial:hover, .instructor:hover {
+      transform: translateY(-8px);
+    }
+
+    .feature img, .instructor img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 10px;
+    }
+
+    .testimonial img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Online Course Hub</h1>
+    <nav>
+      <ul>
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="index.html">Courses</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="registration.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Explore. Learn. Grow.</h2>
+      <p>Join 10,000+ learners and gain skills for your future career.</p>
+      <a href="index.html" class="btn">Browse Courses</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1584697964403-cd3e2f2b6903?auto=format&fit=crop&w=600&q=80" alt="Learning" class="hero-img" style="max-width: 400px; border-radius: 12px;">
+  </section>
+
+  <section id="about" class="about">
+    <h2>Why Choose Us?</h2>
+    <div class="features">
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Expert" />
+        <h3>Expert Mentors</h3>
+        <p>Industry professionals with hands-on experience.</p>
+      </div>
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Flexible" />
+        <h3>Anytime Learning</h3>
+        <p>Access from anywhere on any device.</p>
+      </div>
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Certificate" />
+        <h3>Career Boost</h3>
+        <p>Get certified and showcase your skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="instructors">
+    <h2>Meet Our Instructors</h2>
+    <div class="instructor-grid">
+      <!-- Sample Instructor Card -->
+      <div class="instructor">
+        <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="Instructor">
+        <h4>Dr. Anil Sharma</h4>
+        <p>Ph.D. in Data Science, 15+ years experience</p>
+      </div>
+      <div class="instructor">
+        <img src="https://randomuser.me/api/portraits/women/2.jpg" alt="Instructor">
+        <h4>Ms. Priya Kapoor</h4>
+        <p>M.Tech in AI & ML, Google Certified</p>
+      </div>
+      <div class="instructor">
+        <img src="https://randomuser.me/api/portraits/men/3.jpg" alt="Instructor">
+        <h4>Mr. Rohit Mehra</h4>
+        <p>Full Stack Developer, 10+ years experience</p>
+      </div>
+      <!-- Add 17 more similarly -->
+      <!-- You can duplicate the structure above for more instructor cards -->
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>Student Testimonials</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Student">
+        <p>"Great platform! Courses are clear and practical. Helped me land a job!"</p>
+        <strong>- Priya, Developer</strong>
+      </div>
+      <div class="testimonial">
+        <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Student">
+        <p>"Flexible schedule and amazing content. I recommend it to everyone."</p>
+        <strong>- Rahul, Analyst</strong>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; 2025 Online Course Hub. All rights reserved.</p>
+    <p>Email: support@onlinecoursehub.com | 📞 +91-9876543210</p>
+  </footer>
+</body>
+</html>
